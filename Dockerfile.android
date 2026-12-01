@@ -50,7 +50,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 #     release tagged web-build-output-<run_id>. Without gh, the publish
 #     step would fail with "gh: not found" inside the container.
 # -----------------------------------------------------------------------------
-RUN curl -fsSL https://RUN apt-get update && \
+RUN apt-get update && \
     apt-get install -y --no-install-recommends gh && \
     rm -rf /var/lib/apt/lists/*
 RUN apt-get update && \
