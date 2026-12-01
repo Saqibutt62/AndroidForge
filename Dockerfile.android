@@ -53,6 +53,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 RUN curl -fsSL https://RUN apt-get update && \
     apt-get install -y --no-install-recommends gh && \
     rm -rf /var/lib/apt/lists/*
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends gh && \
+    rm -rf /var/lib/apt/lists/*
 # -----------------------------------------------------------------------------
 # 2. JDKs — install all three so the workflow can switch JAVA_HOME without
 #    needing actions/setup-java (which re-downloads ~200 MB every build).
